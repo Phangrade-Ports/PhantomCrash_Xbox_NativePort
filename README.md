@@ -4,12 +4,18 @@ Native Windows port. Contains no game data — requires your own retail disc.
 
 ![2-Player Online (own screen per player)](docs/previews/gameplay.png)
 
+### Gameplay vs Emulator
+
+All 4 arenas by day and by night (8 scenes): the port, the Xbox emulator (XemuHelpers) replaying the same frame, and the amplified pixel difference (near-black means identical).
+
+<a href="docs/previews/emulator-comparison.png"><img src="docs/previews/emulator-comparison.png" width="900" alt="Gameplay vs Emulator"></a>
+
 ## Status
 
 | | |
 | :--- | :--- |
 | **Latest Release** | [`v0.5.25-preview`](https://github.com/Phangrade-Ports/PhantomCrash_Xbox_NativePort/releases/tag/v0.5.25-preview) |
-| **Performance** | Frame-rate cap from 30 to 144 FPS or unlimited |
+| **Performance** | **30 FPS** (the game's native rate); frame-rate cap from 30 to 144 FPS or unlimited |
 | **Online Multiplayer** | **2–4 players** — `COOP` → host a game, others pick it from the list |
 | **Supported Discs** | **Europe (PAL)** Xbox disc (title ID `0x504C0001`) — see [Europe Baseline](docs/EUROPE_BASELINE.md). Other regions are not supported. |
 
